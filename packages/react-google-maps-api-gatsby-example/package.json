@@ -109,7 +109,7 @@
     "jest-cli": "27.5.1",
     "rimraf": "3.0.2",
     "ts-jest": "27.1.4",
-    "webpack": "5.71.0"
+    "webpack": "5.104.1"
   },
   "repository": {
     "type": "git",
